@@ -1,111 +1,72 @@
+# Mohammed Taaha Tahseem — Personal Portfolio
 
-# Taaha Creative Portfolio — Cinematic Edition
+**AI/ML Engineer | Full-Stack Developer**
 
-A React + Vite personal portfolio with a Netflix-inspired profile-selection intro, cinematic black/burgundy styling, animated interactions, and responsive project cards.
+A responsive personal portfolio built with React and Vite. It presents my technical interests, selected projects, education, leadership activities, certifications, and ways to connect.
+
+🌐 **Live portfolio:** https://taaha-s-portfolio.vercel.app/
+
+## About
+
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Malla Reddy College of Engineering, Hyderabad. I enjoy building practical applications, exploring AI/ML, and developing full-stack solutions.
+
+## Portfolio sections
+
+- Introduction and profile
+- About and technical skills
+- Featured projects and demonstrations
+- Education, certifications, and achievements
+- Experience and leadership activities
+- Contact and résumé
+
+## Featured projects
+
+| Project | Overview |
+|---|---|
+| [ResumeMatch](https://github.com/taaha2627/ResumeMatch) | Resume analysis, skill extraction, and job matching |
+| [Slicktrace](https://github.com/taaha2627/Slicktrace) | Ongoing marine oil-spill monitoring project concept using satellite and AIS data |
+| Plant Leaf Disease Detection | Deep-learning-based plant disease classification |
+| AI-Based Crop Recommendation | Machine-learning-based crop recommendation |
+
+## Technology
+
+- **Frontend:** React, Vite, JavaScript, HTML, CSS
+- **Backend / AI projects:** Python, FastAPI, Flask
+- **Tools:** Git, GitHub, Vercel
 
 ## Run locally
 
+### Prerequisites
+- Node.js (LTS recommended)
+- npm
+
+### Setup
+
 ```bash
+git clone https://github.com/taaha2627/Taaha-s-Portfolio.git
+cd Taaha-s-Portfolio
 npm install
 npm run dev
 ```
 
-## Build for production
+Vite prints the local development URL in the terminal.
+
+### Production build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Main files
+## Deployment
 
-- `src/main.jsx` — intro/profile selection and portfolio sections/interactions.
-- `src/styles.css` — cinematic theme, intro screen, layouts, responsive styles.
-- `public/profile.png` — professional portrait.
-- `public/Taaha_Tahseem_Resume.pdf` — résumé preview/download.
-- `.github/workflows/deploy.yml` — GitHub Pages workflow.
+The portfolio is published at [taaha-s-portfolio.vercel.app](https://taaha-s-portfolio.vercel.app/). Deployment configuration may vary by hosting provider.
 
-The intro cards are visual entry points to the same portfolio, not separate user accounts. The contact form currently opens the visitor's email app with a prefilled message; it does not submit to a backend.
-=======
-# Mohammed Taaha Tahseem | Personal Portfolio
-
-### AI/ML Engineer | Full-Stack Developer
-
-Welcome to my personal portfolio repository! This project showcases my technical journey, projects, skills, leadership experience, certifications, and achievements.
-
-## About Me
-
-I'm Mohammed Taaha Tahseem, a final-year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
-
-I'm passionate about developing intelligent applications, building full-stack solutions, exploring emerging technologies, and solving real-world problems through software engineering.
-
-## Portfolio Features
-
-- Professional introduction and profile
-- Technical skills and technology stack
-- Featured projects and live demonstrations
-- Experience and leadership activities
-- Education and certifications
-- Hackathons and achievements
-- Contact form for professional opportunities
-- Resume viewing and download
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| ResumeMatch AI Career Studio | AI-powered resume analysis and job matching platform |
-| AI-Based Crop Recommendation | Machine learning-based crop recommendation |
-| Plant Leaf Disease Detection | CNN-based plant disease detection |
-| Slicktrace Oil Detection System | Sentinel-1 SAR and AIS/GPS-based oil-spill detection concept |
-
-## Technology Stack
-
-**Frontend:** React, JavaScript, HTML, CSS
-
-**Backend:** Python, FastAPI, Flask
-
-**AI & Machine Learning:** TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy
-
-**Database:** SQL, MongoDB
-
-**Tools & Cloud:** Git, GitHub, Docker, Google Cloud Platform, Vercel
-
-## Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/taaha2627/taaha-portfolio.git
-```
-
-Navigate into the project:
-
-```bash
-cd taaha-portfolio
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
-## Connect With Me
+## Contact
 
 - **GitHub:** https://github.com/taaha2627
 - **LinkedIn:** https://www.linkedin.com/in/mohammed-taaha-tahseem-589235354/
 - **Email:** taaha2627@gmail.com
-- **Portfolio:** Add your deployed website URL here.
 
-## License
-
-This project is intended to showcase my personal portfolio and development work.
+---
+*Built to document my learning journey and the projects I create.*
